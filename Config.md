@@ -1,0 +1,13 @@
+Config file is saved at {minecraft_home}/config/fluidtank.cfg
+
+1. RemoveRecipe
+    * True to remove all recipe to make tank. Use other mod to add more hard recipe.
+
+2. enableOldRender
+    * False to enable old render. A tank as an item seems to contain no fluids. Tanks in world shows their content.
+    //TODO picture
+
+3. OreName
+    * Change the items to craft tanks. This accepts only OreDictionary names. See the default values. If you set wrong value, the recipe will be disabled.
+
+4. showInvisibleTankInTab

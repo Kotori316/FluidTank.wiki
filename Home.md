@@ -2,6 +2,7 @@ Welcome to the FluidTank wiki!
 
 Download from [CurseForge](https://minecraft.curseforge.com/projects/largefluidtank).
 
+* [Config](Config)
 ---
 
 There are 7 tiers and each tier has some variants.
