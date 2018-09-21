@@ -2,24 +2,26 @@ Welcome to the FluidTank wiki!
 
 Download from [CurseForge](https://minecraft.curseforge.com/projects/largefluidtank).
 
+---
+
 There are 7 tiers and each tier has some variants.
 
 * Tier 1
-    Wood - 4,000 mB
+    * Wood - 4,000 mB
 * Tier 2
-    Stone - 16,000 mB
-    Copper - 32,000 mB
-    Tin - 64,000 mB
+    * Stone - 16,000 mB
+    * Copper - 32,000 mB
+    * Tin - 64,000 mB
 * Tier 3
-    Iron - 128,000 mB
-    Lead - 256,000 mB
-    Bronze - 512,000 mB
-    Silver - 1,024,000 mB
+    * Iron - 128,000 mB
+    * Lead - 256,000 mB
+    * Bronze - 512,000 mB
+    * Silver - 1,024,000 mB
 * Tier 4
-    Gold - 4,096 B
+    * Gold - 4,096 B
 * Tier 5
-    Diamond - 16,384 B
+    * Diamond - 16,384 B
 * Tier 6
-    Emerald - 65,536 B
+    * Emerald - 65,536 B
 * Tier 7
-    Star - 1,048,576 B
+    * Star - 1,048,576 B
