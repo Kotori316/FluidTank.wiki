@@ -14,7 +14,7 @@ There are 7 tiers and each tier has some variants.
     * Copper - 32,000 mB
     * Tin - 64,000 mB
 * Tier 3
-    * Iron - 128,000 mB
+    * Iron - 256,000 mB
     * Lead - 256,000 mB
     * Bronze - 512,000 mB
     * Silver - 1,024,000 mB
