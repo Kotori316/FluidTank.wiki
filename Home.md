@@ -26,3 +26,7 @@ There are 7 tiers and each tier has some variants.
     * Emerald - 65,536 B
 * Tier 7
     * Star - 1,048,576 B
+
+---
+You can convert normal tanks to invisible tanks by just crafing.
+Invisible tanks don't show their content in neither world nor inventry. The rendering is disabled.
