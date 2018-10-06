@@ -1,7 +1,7 @@
 Config file is saved at {minecraft_home}/config/fluidtank.cfg
 
 1. RemoveRecipe
-    * True to remove all recipe to make tank. Use other mod to add more hard recipe.
+    * True to remove all recipe to create tank. Use other mod to add more hard recipe.
 
 2. enableOldRender
     * False to enable old render. A tank as an item seems to contain no fluids. Tanks in world shows their content. Left is False, right True.
