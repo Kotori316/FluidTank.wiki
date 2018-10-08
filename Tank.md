@@ -14,7 +14,7 @@ Right click with an empty hand to see tank information.
 
 ---
 
-Comparator next to tank outputs signal depending on how many amount the tank has. 
+Comparator next to tank can output redstone signal depending on how many amount the tank has. 
 ![](https://raw.githubusercontent.com/wiki/Kotori316/FluidTank/tanks/0comparator.png)
 All comparators next to connected tanks output the same strength.
 ![](https://raw.githubusercontent.com/wiki/Kotori316/FluidTank/tanks/9comparator.png)
