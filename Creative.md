@@ -3,6 +3,7 @@
 Use Creative Tank.
 ![](https://raw.githubusercontent.com/wiki/Kotori316/FluidTank/creative/1.png)
 ![](https://raw.githubusercontent.com/wiki/Kotori316/FluidTank/creative/2.png)
+Just right click with water bucket.
 ![](https://raw.githubusercontent.com/wiki/Kotori316/FluidTank/creative/3.png)
 
 ---

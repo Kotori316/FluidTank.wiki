@@ -5,6 +5,7 @@ Download from [CurseForge](https://minecraft.curseforge.com/projects/largefluidt
 * [Config](Config)
 * [Tank](Tank)
 * [AE2](Ae2)
+* [Creative Tank](Creative)
 ---
 
 There are 7 tiers and each tier has some variants.
