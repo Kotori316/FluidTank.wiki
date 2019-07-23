@@ -1,0 +1,26 @@
+Pictures of tank recipes.
+
+**Wood Tank**
+Normal Recipe
+![](https://raw.githubusercontent.com/wiki/Kotori316/FluidTank/tanks/recipe_wood.png)
+Easy Recipe
+![](https://gist.githubusercontent.com/Kotori316/8c426c7e1ea70856bf5f2545048c49a9/raw/060dc7a95f923d722fe466256d7609d3854fa906/2019-07-12_10.04.23.png)
+
+**Stone Tank**
+![](https://raw.githubusercontent.com/wiki/Kotori316/FluidTank/tanks/recipe_stone.png)
+
+**Iron Tank**
+![](https://raw.githubusercontent.com/wiki/Kotori316/FluidTank/tanks/recipe_iron.png)
+
+**Gold Tank**
+![](https://raw.githubusercontent.com/wiki/Kotori316/FluidTank/tanks/recipe_gold.png)
+
+**Diamond Tank**
+![](https://raw.githubusercontent.com/wiki/Kotori316/FluidTank/tanks/recipe_diamond.png)
+
+**Emerald Tank**
+![](https://raw.githubusercontent.com/wiki/Kotori316/FluidTank/tanks/recipe_emerald.png)
+
+**Star Tank**
+![](https://raw.githubusercontent.com/wiki/Kotori316/FluidTank/tanks/recipe_star.png)
+
