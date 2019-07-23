@@ -1,11 +1,12 @@
 Welcome to the FluidTank wiki!
 
-Download from [CurseForge](https://minecraft.curseforge.com/projects/largefluidtank).
+Download from [CurseForge](https://www.curseforge.com/minecraft/mc-mods/largefluidtank).
 
 * [Config](Config)
 * [Tank](Tank)
 * [AE2](Ae2)
 * [Creative Tank](Creative)
+* [Recipe](Recipe)
 ---
 
 There are 7 tiers and each tier has some variants.
