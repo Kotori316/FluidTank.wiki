@@ -1,6 +1,8 @@
 Pictures of tank recipes.
+Screen shots are taken in Minecraft 1.14.3.
 
 **Wood Tank**
+
 Normal Recipe
 ![](https://raw.githubusercontent.com/wiki/Kotori316/FluidTank/tanks/recipe_wood.png)
 Easy Recipe
