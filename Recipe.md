@@ -1,28 +1,31 @@
 Pictures of tank recipes.
 Screen shots are taken in Minecraft 1.14.3.
 
-**Wood Tank**
+#### Wood Tank
 
-Normal Recipe
+##### Normal Recipe
 ![](https://raw.githubusercontent.com/wiki/Kotori316/FluidTank/tanks/recipe_wood.png)
-Easy Recipe
+
+##### Easy Recipe
 ![](https://gist.githubusercontent.com/Kotori316/8c426c7e1ea70856bf5f2545048c49a9/raw/060dc7a95f923d722fe466256d7609d3854fa906/2019-07-12_10.04.23.png)
 
-**Stone Tank**
+#### Stone Tank
 ![](https://raw.githubusercontent.com/wiki/Kotori316/FluidTank/tanks/recipe_stone.png)
 
-**Iron Tank**
+#### Iron Tank
 ![](https://raw.githubusercontent.com/wiki/Kotori316/FluidTank/tanks/recipe_iron.png)
 
-**Gold Tank**
+#### Gold Tank
 ![](https://raw.githubusercontent.com/wiki/Kotori316/FluidTank/tanks/recipe_gold.png)
 
-**Diamond Tank**
+#### Diamond Tank
 ![](https://raw.githubusercontent.com/wiki/Kotori316/FluidTank/tanks/recipe_diamond.png)
 
-**Emerald Tank**
+#### Emerald Tank
 ![](https://raw.githubusercontent.com/wiki/Kotori316/FluidTank/tanks/recipe_emerald.png)
 
-**Star Tank**
+#### Star Tank
 ![](https://raw.githubusercontent.com/wiki/Kotori316/FluidTank/tanks/recipe_star.png)
 
+#### Chest as Tank
+![](https://raw.githubusercontent.com/wiki/Kotori316/FluidTank/cat/recipe_cat.png)

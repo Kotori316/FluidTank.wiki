@@ -7,6 +7,7 @@ Download from [CurseForge](https://www.curseforge.com/minecraft/mc-mods/largeflu
 * [AE2](Ae2)
 * [Creative Tank](Creative)
 * [Recipe](Recipe)
+* [Chest as Tank](ChestAsTank)
 ---
 
 There are 7 tiers and each tier has some variants.
