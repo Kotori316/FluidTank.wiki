@@ -29,3 +29,4 @@ Screen shots are taken in Minecraft 1.14.3.
 
 #### Chest as Tank
 ![](https://raw.githubusercontent.com/wiki/Kotori316/FluidTank/cat/recipe_cat.png)
+You can use any chests and barrel as the center item.
