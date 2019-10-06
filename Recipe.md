@@ -32,5 +32,6 @@ Screen shots are taken in Minecraft 1.14.3.
 You can use any chests and barrel as the center item.
 
 #### Fluid Pipe
-![](https://raw.githubusercontent.com/wiki/Kotori316/FluidTank/cat/recipe_pipe.png)
+![](https://raw.githubusercontent.com/wiki/Kotori316/FluidTank/pipe/recipe_pipe.png)
 You can use any glass (colored or colorless) for corners. Ay ender pearls can be used as the center item.
+
