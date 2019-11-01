@@ -7,6 +7,8 @@ Download from [CurseForge](https://www.curseforge.com/minecraft/mc-mods/largeflu
 * [AE2](Ae2)
 * [Creative Tank](Creative)
 * [Recipe](Recipe)
+* [Chest as Tank](ChestAsTank)
+* [Fluid Pipe](Pipe)
 ---
 
 There are 7 tiers and each tier has some variants.
@@ -32,5 +34,5 @@ There are 7 tiers and each tier has some variants.
     * Star - 1,048,576 B
 
 ---
-You can convert normal tanks to invisible tanks by just crafing.
-Invisible tanks don't show their content in neither world nor inventry. The rendering is disabled.
+You can convert normal tanks to invisible tanks by just crafting.
+Invisible tanks don't show their content in neither world nor inventory. The rendering is disabled.
