@@ -34,3 +34,7 @@ Change pipe state to `Input`.
 Done!
 ![g5](https://raw.githubusercontent.com/wiki/Kotori316/FluidTank/pipe/g5.png)
 
+## Config Options
+* `enablePipeRainbowRenderer` (default=true) set false to stop rainbow rendering of pipe. You can set your favorite color for pipe.
+* `pipeColor` (default=-1) This entry works when `enablePipeRainbowRenderer` is false. Set color in decimal format. Pick color on [this site](https://www.google.com/search?q=hex+color) and **add `FFFFFFFFFF` as prefix**, then convert to dec from hex.  
+  Example. Color `0f21a8`(blue) should be added `FFFFFFFFFF`, then convert `FFFFFFFFFF0f21a8` to dec and result is `-15785560`.
