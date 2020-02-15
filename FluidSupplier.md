@@ -1,6 +1,6 @@
 Menu
-* Infinite Water Supplier
-* Infinite Fluid Supplier
+* [Infinite Water Supplier](https://github.com/Kotori316/FluidTank/wiki/FluidSupplier#infinite-water-supplier)
+* [Infinite Fluid Supplier](https://github.com/Kotori316/FluidTank/wiki/FluidSupplier#infinite-fluid-supplier)
 
 Both blocks can be disabled by changing the config option `enableFluidSupplier`.
 
