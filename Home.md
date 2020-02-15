@@ -2,6 +2,8 @@ Welcome to the FluidTank wiki!
 
 Download from [CurseForge](https://www.curseforge.com/minecraft/mc-mods/largefluidtank).
 
+This mod needs libraly mod, [Scalable Cat's Force](https://www.curseforge.com/minecraft/mc-mods/scalable-cats-force) if you're playing Minecraft 1.13.2 or newer.
+
 * [Config](Config)
 * [Tank](Tank)
 * [AE2](Ae2)
@@ -9,6 +11,7 @@ Download from [CurseForge](https://www.curseforge.com/minecraft/mc-mods/largeflu
 * [Recipe](Recipe)
 * [Chest as Tank](ChestAsTank)
 * [Fluid Pipe](Pipe)
+* [Infinite Fluid/Water Supplier](FluidSupplier)
 ---
 
 There are 7 tiers and each tier has some variants.
