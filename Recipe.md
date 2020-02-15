@@ -43,3 +43,7 @@ You can use any chests and barrel as the center item.
 ![](https://raw.githubusercontent.com/wiki/Kotori316/FluidTank/pipe/recipe_pipe.png)
 You can use any glasses (colored or colorless) for corners. Both Ender pearls and Ender eye can be used as the center item.
 
+#### Infinite Water Supplier
+![](https://raw.githubusercontent.com/wiki/Kotori316/FluidTank/creative/recipe_supplier.png)
+4 Water buckets, an Iron Ingot, 2 Gold Ingots, an Iron Block and a Dirt.
+
