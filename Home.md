@@ -20,12 +20,12 @@ There are 7 tiers and each tier has some variants.
     * Wood - 4,000 mB
 * Tier 2
     * Stone - 16,000 mB
-    * Copper - 32,000 mB
-    * Tin - 64,000 mB
+    * Copper - 40,000 mB
+    * Tin - 48,000 mB
 * Tier 3
     * Iron - 256,000 mB
-    * Lead - 256,000 mB
-    * Bronze - 512,000 mB
+    * Lead - 192,000 mB
+    * Bronze - 384,000 mB
     * Silver - 1,024,000 mB
 * Tier 4
     * Gold - 4,096 B
