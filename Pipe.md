@@ -1,4 +1,6 @@
-"Fluid Pipe" , available in 1.14.4, is a block to transfer fluids from a fluid handler to another handler. Fluid handler is something which has ability to receive or push fluids, like a tank. Pipes enable you to move fluids automatically from tank to machine that consumes fluid.
+"Fluid Pipe" , available in 1.14.4 or newer minecraft version, is a block to transfer fluids from a fluid handler to another handler. Fluid handler is something which has ability to receive or push fluids, like a tank. Pipes enable you to move fluids automatically from tank to machine that consumes fluid.
+
+"Item Pipe" is available in 1.15.2 or newer version. It transfers items from/to some storages(Chest, Item Handler, Minecart with Chest, Minecart with Hopper). It takes time(some secends) to pull items first, but the speed will go up. It transfers 16 items at one operation.
 
 ## 4 Connection Types
 For each pipe and each direction, pipe has connection state. `Not Connected`, `Connected`, `Input`, `Output`.
@@ -34,7 +36,13 @@ Change pipe state to `Input`.
 Done!
 ![g5](https://raw.githubusercontent.com/wiki/Kotori316/FluidTank/pipe/g5.png)
 
+## Change color(from 1.16.4)
+You can change color of pipes with **Dyes**. Just right click with Dyes to change pipe color. The item will not be consumed and the pipe connection will not change. The default color is white.
+
+Different color pipes are not connected automatically(when placed into the world) unless you connect manualy.
+
 ## Config Options
-* `enablePipeRainbowRenderer` (default=true) set false to stop rainbow rendering of pipe. You can set your favorite color for pipe.
+* `enablePipeRainbowRenderer` (default=false) set true to enable rainbow rendering of pipe.
 * `pipeColor` (default=-1) This entry works when `enablePipeRainbowRenderer` is false. Set color in decimal format. Pick color on [this site](https://www.google.com/search?q=hex+color) and **add `FFFFFFFFFF` as prefix**, then convert to dec from hex.  
   Example. Color `0f21a8`(blue) should be added `FFFFFFFFFF`, then convert `FFFFFFFFFF0f21a8` to dec and result is `-15785560`.
+  This entry sets the default color(the initial state when placed into world) of pipes.
