@@ -37,7 +37,7 @@ Done!
 ![g5](https://raw.githubusercontent.com/wiki/Kotori316/FluidTank/pipe/g5.png)
 
 ## Change color(from 1.16.4)
-You can change color of pipes with **Dyes**. Just right click with Dyes to change pipe color. The item will not be consumed and the pipe connection will not change. The default color is white.
+You can change color of pipes with **Dyes** or dyed Leather Armor(see [this](https://minecraft.gamepedia.com/Dye#Dyeing_armor) to detail of dyeing). Just right click with Dyes to change pipe color. The item will not be consumed and the pipe connection will not change. The default color is white.
 
 Different color pipes are not connected automatically(when placed into the world) unless you connect manualy.
 
