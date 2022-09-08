@@ -6,6 +6,7 @@ This mod needs libraly mod, [Scalable Cat's Force](https://www.curseforge.com/mi
 
 * [Config](Config)
 * [Tank](Tank)
+  * [Tooltip](Tooltip)
 * [AE2](Ae2)
 * [Creative Tank](Creative)
 * [Recipe](Recipe)
